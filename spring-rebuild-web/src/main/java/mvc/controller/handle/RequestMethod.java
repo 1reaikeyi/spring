@@ -1,8 +1,10 @@
-package mvc.method;
+package mvc.controller.handle;
 
 /**
- * ClassName: 【16】method.RequestMethod
- * Description: 请求方式枚举
+
+ *
+ * 【web 流程 · 第3步：映射来源】
+ * 作用：配合 @RequestMapping.method 指定请求方式（GET/POST…），供匹配使用。
  */
 public enum RequestMethod {
     GET("GET"), POST("POST"), PUT("PUT"), DELETE("DELETE");

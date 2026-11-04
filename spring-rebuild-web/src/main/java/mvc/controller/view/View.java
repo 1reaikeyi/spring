@@ -1,4 +1,4 @@
-package mvc.view;
+package mvc.controller.view;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
@@ -6,8 +6,11 @@ import jakarta.servlet.http.HttpServletResponse;
 import java.util.Map;
 
 /**
- * ClassName: 【12】view.View
- * Description:
+
+ * Description: 视图接口
+ *
+ * 【web 流程 · 第8步：渲染视图】
+ * 作用：把模型数据渲染成响应内容写入 response；由 ViewResolver（第7步）产出。
  */
 public interface View {
     /**

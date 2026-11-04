@@ -2,6 +2,12 @@ package mvc.context;
 
 import jakarta.servlet.ServletContext;
 
+/**
+
+ * 【web 流程 · 第2步：加载上下文】
+ * 作用：由 DispatcherServlet.init() 创建，承载 ApplicationContext 的加载过程，
+ *      并把 ServletContext 交给后续步骤使用。
+ */
 public class WebApplication extends ApplicationContext{
 
     private ServletContext servletContext;

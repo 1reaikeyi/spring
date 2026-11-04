@@ -1,4 +1,4 @@
-package mvc.controller;
+package mvc.controller.interceptor;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
@@ -7,8 +7,10 @@ import mvc.model.ModelAndView;
 import java.util.List;
 
 /**
- * ClassName: 【2】web.HandlerExecutionChain
- * Description: 处理器执行链
+ *
+ * 【web 流程 · 第4/6/9步：拦截器执行】
+ * 作用：第4步 applyPreHandle() 顺序执行前置拦截 → 第6步 applyPostHandle() 逆序执行后置拦截
+ *      → 第9步 triggerAfterCompletion() 逆序执行最终拦截；由 DispatcherServlet 驱动。
  */
 public class HandlerExecutionChain {
     /**

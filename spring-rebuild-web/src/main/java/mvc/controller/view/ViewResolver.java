@@ -1,10 +1,12 @@
-package mvc.view;
+package mvc.controller.view;
 
 import java.util.Locale;
 
 /**
- * ClassName: 【10】view.ViewResolver
- * Description:视图解析器接口
+
+ *
+ * 【web 流程 · 第7步：解析视图】
+ * 作用：把逻辑视图名（如 "use"）解析为具体 View 对象，交给第8步渲染。
  */
 public interface ViewResolver {
     /**

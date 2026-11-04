@@ -3,13 +3,13 @@
 <!--    组件扫描-->
     <component-scan base-package="test"/>
 <!--    视图-->
-    <bean class="mvc.view">
+    <bean class="mvc.controller.view.InternalResourceViewResolver">
         <property name="prefix" value="web/"/>
         <property name="suffix" value=".html"/>
     </bean>
 <!--    拦截器-->
     <interceptors>
-        <bean class="mvc.interceptor.Interceptor1.java"/>
-        <bean class="mvc.interceptor.Interceptor2.java"/>
+        <bean class="mvc.controller.interceptor.Interceptor1"/>
+        <bean class="mvc.controller.interceptor.Interceptor2"/>
     </interceptors>
 </beans>

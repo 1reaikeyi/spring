@@ -1,8 +1,8 @@
 package mvc.model;
 
 /**
- * ClassName: 【9】model.ModelAndView
- * Description:
+ * 【web 流程 · 第5步返回，第7/8步消费】
+ * 作用：第5步由适配器返回；第7步交给 ViewResolver 解析出 View，第8步渲染时携带 model。
  */
 public class ModelAndView {
     private Object view;

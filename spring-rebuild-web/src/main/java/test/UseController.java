@@ -2,7 +2,7 @@ package test;
 
 import mvc.annotion.Controller;
 import mvc.annotion.RequestMapping;
-import mvc.method.RequestMethod;
+import mvc.controller.handle.RequestMethod;
 
 @Controller
 public class UseController {

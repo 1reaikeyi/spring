@@ -1,10 +1,14 @@
-package mvc.controller;
+package mvc.controller.mapping;
 
 import jakarta.servlet.http.HttpServletRequest;
+import mvc.controller.interceptor.HandlerExecutionChain;
 
 /**
- * ClassName: 【3】web.HandlerMapping
- * Description: 处理器映射器（根据请求路径映射到HandlerMethod上）
+
+ *
+ * 【web 流程 · 第3步：找处理器】
+ * 作用：根据 request 找到对应的处理器，并包成 HandlerExecutionChain
+ *      （含 HandlerMethod + 拦截器）返回给 DispatcherServlet。
  */
 public interface HandlerMapping {
 
